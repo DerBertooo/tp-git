@@ -1,1 +1,3 @@
 ce repository va servir au tp1 du cours de cproj
+prénom : Justin
+nom : mi-beurre
